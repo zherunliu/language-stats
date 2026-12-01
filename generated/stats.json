@@ -7,22 +7,22 @@
   },
   "user": "zherunliu",
   "name": "rico",
-  "collected_at": "2026-11-01T06:24:57+00:00",
+  "collected_at": "2026-12-01T16:16:41+00:00",
   "repositories": 23,
-  "stars": 10,
+  "stars": 4,
   "forks": 0,
-  "contributions": 683,
-  "lines_changed": 308945,
+  "contributions": 703,
+  "lines_changed": 302593,
   "views_14d": null,
   "languages": [
     {
       "name": "TypeScript",
-      "size": 549178,
+      "size": 1164759,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "size": 543595,
+      "size": 536520,
       "color": "#663399"
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "name": "Vue",
-      "size": 212125,
+      "size": 154239,
       "color": "#41b883"
     },
     {
       "name": "JavaScript",
-      "size": 128313,
+      "size": 119667,
       "color": "#f1e05a"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "name": "HTML",
-      "size": 57606,
+      "size": 57060,
       "color": "#e34c26"
     },
     {
